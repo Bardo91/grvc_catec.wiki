@@ -1,14 +1,10 @@
 Repository structure:
 
     BASE/
-     |--->libraries/
-     |      |--->lib1
-     |            |--->src/
-     |            |--->bin/
-     |            |--->makefile & project settings
-     |      |--->lib2 (submodule)
-     |            |---> Internal structure
-     |   ...
+     |--->lib/
+     |      |--->src/
+     |      |--->bin/
+     |      |--->makefile & project settings
      |--->projects/
      |      |--->prj1/
      |            |--->src/

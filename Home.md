@@ -6,7 +6,8 @@ Repository structure:
      |            |--->src/
      |            |--->bin/
      |            |--->makefile & project settings
-     |      |--->lib2
+     |      |--->lib2 (submodule)
+     |            |---> Internal structure
      |   ...
      |--->projects/
      |      |--->prj1/
